@@ -1,10 +1,11 @@
 format: 1
 product: RetailPOS Lite
 channel: trial
-version: 0.1.1
-published: 2026-12-26
-installer: https://github.com/ZohaibKhan192/RetailPOS_Release/releases/download/v0.1.1/RetailPOS-Lite-Setup-0.1.1.exe
-size: 3278701
-sha256: dccd646dab67da97365639a4eddc98e1cb4a314a3f1202315e60e0960a3377f5
-notes: Test update
-signature: XZtAhd5AYu4fw/W369ZoumxjE8KnIMF1P8znH9GfSTU8NFrC5iaVv1TlDeHpNDBET2KywW3MYcsNSLDcAF34BLZWx8YuvtJ8ROj0F5dKcBEKmPAPemawsyX1yliNuVYANHA+twVXOdEf+mrOVhA9ao110Mtd+AhpzFgW0E3QaTpX6cCWKL6Z4mjjM+kJewhmit6Nr2L5qJob/OzUpg92Rx2yySOYgd5g4bKA8hFaeAOF9SS6JaI7ikLceKTR9c4YJyv9n6RSyJIzjPNit2tTqxMG+MwvLWWxkk4goDAy1jqh7OB3VQ5aJ3Ws4ziWp4E4AHpLKp+PwtRtArL34101P4ZorliLZ3gGkox3FV6XGBQK37yqtVNunDgfNxPsAt3cNpdctyuL6la2063t+rTwtqmnERpGXSDmdJ4cfreOj+v4EOHIVsAruteiYluaTlCmtnFDF70XSQZ62sxHebQ1zzFeBmTeSSMmGwjTII7ZO3fLhzGOKekBlIyZBzwFupvD
+version: 0.2.0
+published: 2026-12-27
+installer: https://github.com/ZohaibKhan192/RetailPOS_Release/releases/download/v0.2.0/RetailPOS-Lite-Setup-0.2.0.exe
+size: 3291671
+sha256: 4fdb9dd8e15510b0992ef88cf50f3d0c38af6fce7fc9c6f2e3c18efd0983b9cc
+notes: Monthly licence: the first month is free
+notes: See it in Account > Licence and Shop ID
+signature: zZXE9wTxM24LfeRWuEFtY6XrSM0//tzP6rhRaY3zRO3aLuUc/60puvNiNTzZ9Em/bRJmIKrDyMeB/vABwr9c0J6Q9QcnK5RPP0Ny0+QS9ocUafzx+HSS8utaHMjYwcwst61FGjh3zxzbG5wBKAJ6AkZIpAzg2XFeeLAPGP3riyAJgzybKOw98jnDLyT9/uf8fZV/zpRVSX+NZ/ctma//kWVWhdpgnFYTMZm73Bgz0NnZx+LcUUVS1SjxPBbsExauZO54oMtAsVj56/Uy7ngfXzS8CmnjysmPCe+/Zl9/sXWJhFVNO/lDREJPpUVAU1gaHl4HaKZuflClXYd+Xf9kAeTiiRvpgT+y5AI3u32DPGjm6fpvzzI2ZcBJ97ujNwYEAHGGVR3nWshKGtVLswBbi0YxJds5IYmr7o/Qi0QCkQ96Ecm87jLq3r+RnjX2wh6oMUJq4jelJY8xtGLTsX/aZ3ky9OfazoKyE1eASuL6wPmGbETgYxbrhYQ48XJ6CMSe
