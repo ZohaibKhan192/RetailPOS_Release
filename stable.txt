@@ -1,0 +1,10 @@
+format: 1
+product: RetailPOS Lite
+channel: stable
+version: 0.1.0
+published: 2026-12-26
+installer: https://github.com/ZohaibKhan192/RetailPOS_Release/releases/download/v0.1.0/RetailPOS-Lite-Setup-0.1.0.exe
+size: 3278791
+sha256: b1aecd955d46a10df2374ab054f871454350d94e864ececcd391fecf6cb16822
+notes: First version
+signature: e3ALBQI21wFikSfYVj/VMo74IQ9yJjGrUSCzgI0BJVrMg5+gO64DyHKv18fFfZfio9zpENss6PF1MCMUiWBV6/CoUCeb/M+fjWE/ZOtbcQvvxuRcTItaEmLbNPOK0HA+IIAJ62hlrnyKg0R6eo7FbtPRXedaa7XYslqYPz79Awme22g0rFBDQA0weNg/VlO93ADbfpdDpAOmKXV1PQEVwsc8dyPd1t4ASuw0ps9A0qEr3m/zdm+nIwv79Dz5zPMLV2lUgxK3R7iIs3ZVOT61x57YPcoJNw45fn1Pex+6TTyqNE6WZ93g5mENyS0eDuJCTBpO9j38E9hLZEUG88VFHyzo720AecbmE16M9Bp+AaoE4fNAZrLG3vmSVYREndlOEMjr6f7Tw8C0vdDArMcZycRKgJqJXnVmgD1tR9MIwEGIs5mrtk1FD+SLdvrg0fdpYdmTkQMNl4OhbRsss3o6UjZ0lf47Z5rxmwVLwQfjFMPcRVevPfTqHKNHJKSRxMjB
